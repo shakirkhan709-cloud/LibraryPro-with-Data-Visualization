@@ -19,7 +19,7 @@ With a modern graphical interface and MySQL database integration, LibraryPro pro
 <p align="center">   <img src="Images/Create_Admin_Account.png" alt="LibraryPro Banner" width="100%"> </p>
 <h5>
   <a href="Images">
-    LibraryPro Image
+    LibraryPro Images
   </a>
 </h5>
 
