@@ -17,6 +17,11 @@ It brings book inventory, member management, book circulation, transaction histo
 With a modern graphical interface and MySQL database integration, LibraryPro provides an organized environment for managing library records and understanding library activities through meaningful insights.
 
 <p align="center">   <img src="Images/Create_Admin_Account.png" alt="LibraryPro Banner" width="100%"> </p>
+<h1>
+  <a href="Images">
+    LibraryPro Image
+  </a>
+</h1>
 
 ---
 
@@ -92,6 +97,24 @@ The application checks whether an administrator account already exists.
 > Note: The current registration implementation includes a development OTP mode. Real SMS delivery is not configured and development OTP must not be treated as production SMS verification.
 
 ### 📸 Login Screen
+
+## 🔑 Demo Login Credentials
+
+Want to explore LibraryPro? Use the following demo administrator credentials to access the application.
+
+| Field | Demo Credentials |
+|---|---|
+| 👤 Username | `Shakirkhan` |
+| 🔒 Password | `1234123412` |
+
+**How to Login:**
+1. Download and configure LibraryPro.
+2. Start the application.
+3. Open the Admin Login screen.
+4. Enter the demo username and password.
+5. Click Login to access the Dashboard.
+
+> ⚠️ **Security Notice:** These are public demo credentials intended only for testing and demonstration with sample data. Anyone who can access this public README can see them. Never use these credentials for a real library or production environment. Change the default password before deployment.
 
 
 
