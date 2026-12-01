@@ -548,7 +548,7 @@ pip install customtkinter matplotlib pandas numpy pillow mysql-connector-python
 ### Step 5: Run the Application
 
 ```bash
-python main_updated.py
+python main.py
 ```
 
 > Run the entry-point file and database initialization instructions matching the current repository version.
