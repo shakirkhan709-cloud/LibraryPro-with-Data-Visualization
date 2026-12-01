@@ -2,9 +2,9 @@
 
 ### Intelligent Library Management • Seamless Operations • Complete Control
 
-\<p align="center">   \<b>A Modern, Data-Driven Library Management System\</b> \</p>
+<p align="center">   <b>A Modern, Data-Driven Library Management System</b> </p>
 
-\<p align="center">   Built with Python • CustomTkinter • MySQL • Matplotlib \</p>
+<p align="center">   Built with Python • CustomTkinter • MySQL • Matplotlib </p>
 
 ---
 
@@ -16,7 +16,7 @@ It brings book inventory, member management, book circulation, transaction histo
 
 With a modern graphical interface and MySQL database integration, LibraryPro provides an organized environment for managing library records and understanding library activities through meaningful insights.
 
-\<p align="center">   \<img src="docs/screenshots/librarypro-banner.png" alt="LibraryPro Banner" width="100%"> \</p>
+<p align="center">   <img src="docs/screenshots/librarypro-banner.png" alt="LibraryPro Banner" width="100%"> </p>
 
 ---
 
