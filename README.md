@@ -17,11 +17,11 @@ It brings book inventory, member management, book circulation, transaction histo
 With a modern graphical interface and MySQL database integration, LibraryPro provides an organized environment for managing library records and understanding library activities through meaningful insights.
 
 <p align="center">   <img src="Images/Create_Admin_Account.png" alt="LibraryPro Banner" width="100%"> </p>
-<h1>
+<h5>
   <a href="Images">
     LibraryPro Image
   </a>
-</h1>
+</h5>
 
 ---
 
